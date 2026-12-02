@@ -6,16 +6,12 @@
   <link></link>
   <description>Public Computers Display</description>
     <item>
-    <title>In Library Screens  - Lobby & Other Screens  - short story</title>
-    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/Public%20Computers/short_story.png</link>
-    <description>N/A</description>
-  </item>  <item>
-    <title>In Library Screens  - Lobby & Other Screens  - hindu in fiction</title>
-    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/Public%20Computers/hindu_in_fiction.png</link>
-    <description>N/A</description>
-  </item>  <item>
     <title>In Library Screens  - Lobby & Other Screens  - Looking for study space</title>
-    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/Public%20Computers/Looking_for_study_space.png</link>
+    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/Public%20Computers/Looking_for_study_space_01.png</link>
+    <description>N/A</description>
+  </item>  <item>
+    <title>In Library Screens  - Lobby & Other Screens  - Cozy Reads</title>
+    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/Public%20Computers/Cozy_Reads.png</link>
     <description>N/A</description>
   </item>
 </channel>
