@@ -2,24 +2,24 @@
 <rss version="2.0">
 
 <channel>
-  <title>MakerSpace Display</title>
+  <title>Maker%20Space Display</title>
   <link></link>
-  <description>MakerSpace Display</description>
+  <description>Maker%20Space Display</description>
     <item>
     <title>Maker Space Library Screen - Know Your Tools List</title>
-    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/MakerSpace/Know_Your_Tools_List.png</link>
+    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/Maker%20Space/Know_Your_Tools_List.png</link>
     <description>N/A</description>
   </item>  <item>
     <title>Maker Space Library Screen - Extended Access Hours</title>
-    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/MakerSpace/Extended_Access_Hours.png</link>
+    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/Maker%20Space/Extended_Access_Hours.png</link>
     <description>N/A</description>
   </item>  <item>
     <title>Maker Space Library Screen - Loanable Devices</title>
-    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/MakerSpace/Loanable_Devices.png</link>
+    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/Maker%20Space/Loanable_Devices.png</link>
     <description>N/A</description>
   </item>  <item>
     <title>Maker Space Library Screen - Give the Gift</title>
-    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/MakerSpace/Give_the_Gift.png</link>
+    <link>https://raw.githubusercontent.com/TechTeamPPL/PPL_Display_Images/main/Maker%20Space/Give_the_Gift.png</link>
     <description>N/A</description>
   </item>
 </channel>
